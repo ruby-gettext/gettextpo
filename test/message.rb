@@ -93,8 +93,10 @@ assert 'each flag' do
   iterator = GettextPO::File.read(path).message_iterator
   message = iterator.next
 
-  assert_equal ['no-wrap'], message.each_sticky_flag.to_a
-  assert_equal ['fuzzy'], message.each_workflow_flag.to_a
+  if GettextPO::LIBGETTEXTPO_VERSION >= (1 << 16)
+    assert_equal ['no-wrap'], message.each_sticky_flag.to_a
+    assert_equal ['fuzzy'], message.each_workflow_flag.to_a
+  end
 
   true
 end
