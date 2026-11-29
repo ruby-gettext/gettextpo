@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## CRuby version 0.4.1 - 2026-11-30
+
+No API change.  Internal improvements only.
+
 ## CRuby and mruby version 0.4.0 - 2026-03-18
 
 - Add `GettextPO::Message#sticky_flags`,
