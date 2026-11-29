@@ -39,7 +39,7 @@
                           gcc-toolchain
                           gdb
                           clang
-                          ruby-3.3
+                          ruby-3.4
                           ruby-rake-compiler
                           ruby-ruby-memcheck
                           gnu-make))
